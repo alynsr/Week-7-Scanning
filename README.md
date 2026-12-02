@@ -1,9 +1,13 @@
 # Lab 6: Scanning (Individual)
 
 **Course:** IKB21403 Vulnerability Analysis — Chapter 4 / Week 7
-**Name:** `<Your Name>`
-**Student ID:** `<Student ID>`
-**Class:** `<Class / Section>`
+
+**Name:** `Nur Alya Insyirah Binti Kamarulzaman`
+
+**Student ID:** `52215125318`
+
+**Class:** `L01-B03`
+
 **Submission date:** 4 December 2026
 
 ---
@@ -711,16 +715,3 @@ This shows: **port 8009**, **protocol tcp**, service **ajp13**, severity **3 (Hi
 - NVD: CVE-2020-1938 (Ghostcat), CVE-2011-2523 (vsftpd 2.3.4 backdoor), CVE-2017-0144 (MS17-010 EternalBlue), CVE-2018-15473 (OpenSSH user enumeration), CVE-2011-3192 (Apache Range DoS): https://nvd.nist.gov/
 - Exploit-DB 48143: Apache Tomcat AJP 'Ghostcat' File Read/Inclusion: https://www.exploit-db.com/exploits/48143
 
----
-
-### Repository structure
-```
-Lab6-Scanning/
-├── README.md
-├── scan.txt
-└── screenshots/
-    ├── A1-http-server.png
-    ├── A2-nmap-p8000.png
-    ├── ...
-    └── C3-packet2-filter.png
-```
