@@ -1,4 +1,4 @@
-# Lab 6: Scanning (Individual)
+# Lab 6: Scanning
 
 **Course:** IKB21403 Vulnerability Analysis — Chapter 4 / Week 7
 
